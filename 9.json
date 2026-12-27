@@ -1,0 +1,9 @@
+{
+  "id": "9",
+  "subject": "Style the auth UI",
+  "description": "Add CSS for the gradient auth screen, card, tabs, inputs, password strength meter, errors, and user chip matching the dark theme.",
+  "activeForm": "Styling auth UI",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "11",
+  "subject": "Verify auth + existing app still work",
+  "description": "Test signup/login/logout flow logic, validation, session gating; confirm analyzer/profile/history untouched.",
+  "activeForm": "Verifying auth and app",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

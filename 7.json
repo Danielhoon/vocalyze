@@ -1,0 +1,9 @@
+{
+  "id": "7",
+  "subject": "Re-verify all functions still work",
+  "description": "Syntax check, ID cross-check, and logic test of new profile generation; confirm existing features untouched.",
+  "activeForm": "Re-verifying functionality",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

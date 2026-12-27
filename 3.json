@@ -1,0 +1,9 @@
+{
+  "id": "3",
+  "subject": "Implement working audio analysis logic",
+  "description": "Create app.js: mic recording, real-time pitch detection (autocorrelation), note detection, canvas visualizer, vocal range/stability scoring, playback, session history.",
+  "activeForm": "Implementing audio analysis logic",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

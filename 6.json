@@ -1,0 +1,9 @@
+{
+  "id": "6",
+  "subject": "Add Voice Profile analysis (pros/cons + solution)",
+  "description": "Extend analysis to compute sharp/flat tendency and wobble; add a Voice Profile UI showing strengths, weaknesses, and a tailored improvement plan. Wire into existing result rendering.",
+  "activeForm": "Adding Voice Profile analysis",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

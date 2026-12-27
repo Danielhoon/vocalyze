@@ -1,0 +1,9 @@
+{
+  "id": "8",
+  "subject": "Build login/signup screen markup",
+  "description": "Add full-screen auth overlay to index.html with Sign In / Sign Up tabs, fields, and a user chip + logout in the topbar.",
+  "activeForm": "Building auth markup",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "1",
+  "subject": "Build HTML structure for Vocalyzeai app",
+  "description": "Create index.html with full web-app UI: sidebar nav, dashboard, live analyzer (record/upload), results view. Dark gradient theme.",
+  "activeForm": "Building HTML structure",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

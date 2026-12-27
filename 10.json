@@ -1,0 +1,9 @@
+{
+  "id": "10",
+  "subject": "Implement dynamic authentication logic",
+  "description": "Create auth.js: localStorage user store, hashed passwords, signup/login validation, live field validation, password strength, session persistence, logout, gating of the app.",
+  "activeForm": "Implementing auth logic",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}
